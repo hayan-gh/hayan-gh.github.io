@@ -14,13 +14,9 @@ Open [http://127.0.0.1:8741](http://127.0.0.1:8741).
 
 ## CV
 
-`cv/Hayan_Aljabr_CV_EN.pdf` is the file behind the Download CV button. Regenerate it with:
+`cv/Hayan_Aljabr_CV_EN.pdf` is the master CV behind the Download CV button. The site serves that file as-is. The GitHub Pages workflow does not generate it.
 
-```bash
-python3 scripts/build_cv_pdf.py
-```
-
-That script needs [fpdf2](https://pypi.org/project/fpdf2/). The public PDF does not include a phone number.
+`scripts/build_cv_pdf.py` can rebuild a text-only PDF from the same facts. It does not write unless you pass `--write`, and that generated file leaves out the phone number. It needs [fpdf2](https://pypi.org/project/fpdf2/).
 
 ## Deploy to GitHub Pages
 

@@ -464,9 +464,10 @@ h3 {
 
 .skill:nth-child(1) { grid-column: 1 / span 2; grid-row: 1; }
 .skill:nth-child(2) { grid-column: 3 / span 2; grid-row: 1; }
-.skill:nth-child(4) { grid-column: 5 / span 2; grid-row: 1; }
-.skill:nth-child(3) { grid-column: 1 / span 4; grid-row: 2; }
-.skill:nth-child(5) { grid-column: 5 / span 2; grid-row: 2; }
+.skill:nth-child(3) { grid-column: 5 / span 2; grid-row: 1; }
+.skill:nth-child(4) { grid-column: 1 / span 2; grid-row: 2; }
+.skill:nth-child(5) { grid-column: 3 / span 2; grid-row: 2; }
+.skill:nth-child(6) { grid-column: 5 / span 2; grid-row: 2; }
 
 .skill h3 {
   font-family: Fraunces, Palatino, serif;
@@ -480,6 +481,8 @@ h3 {
   grid-template-columns: 1.4fr 0.8fr;
   gap: 0.9rem;
 }
+
+.study .panel:only-child { grid-column: 1 / -1; }
 
 .panel { padding: 1rem 1.1rem 1.15rem; }
 
